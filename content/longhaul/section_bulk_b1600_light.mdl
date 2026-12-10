@@ -1,0 +1,357 @@
+function data()
+return {
+	boundingInfo = { bbMax = { 2.06, 0.85, 1.75, }, bbMin = { -2.06, -0.85, 0.7, }, },
+	collider = {
+		params = { halfExtents = { 1.95, 0.8, 0.3, }, },
+		transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.15, 1, },
+		type = "BOX",
+	},
+	lods = {
+		{
+			node = {
+				children = {
+					{ materials = { "mat/longhaul_steel.mtl", }, mesh = "msh/section_body_bulk_b1600_light_lod0.msh", name = "body", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, }, },
+					{
+						children = {
+							{
+								materials = { "mat/longhaul_steel.mtl", },
+								mesh = "msh/section_g1_lod0.msh",
+								name = "g1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								children = { { materials = { "mat/longhaul_steel.mtl", }, mesh = "msh/section_wheel_lod0.msh", name = "w1", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, }, }, },
+							},
+						},
+						name = "g1_grp",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.2, 0, 0.9, 1, },
+					},
+					{ materials = { "mat/longhaul_steel.mtl", }, mesh = "msh/section_wheel_lod0.msh", name = "w2", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.2, 0, 0.9, 1, }, },
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 0,
+			visibleTo = 150,
+		},
+		{
+			node = {
+				children = {
+					{ materials = { "mat/longhaul_steel.mtl", }, mesh = "msh/section_body_bulk_b1600_light_lod1.msh", name = "body", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, }, },
+					{
+						children = {
+							{
+								materials = { "mat/longhaul_steel.mtl", },
+								mesh = "msh/section_g1_lod0.msh",
+								name = "g1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								children = { { materials = { "mat/longhaul_steel.mtl", }, mesh = "msh/section_wheel_lod0.msh", name = "w1", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, }, }, },
+							},
+						},
+						name = "g1_grp",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.2, 0, 0.9, 1, },
+					},
+					{ materials = { "mat/longhaul_steel.mtl", }, mesh = "msh/section_wheel_lod0.msh", name = "w2", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.2, 0, 0.9, 1, }, },
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 150,
+			visibleTo = 1000,
+		},
+	},
+	metadata = {
+		availability = { yearFrom = 1955, yearTo = 0, },
+		cost = { price = -1, },
+		description = {
+			description = _("LH_SEC_DESC_SECTION_BULK_B1600_LIGHT"),
+			name = _("LH_SEC_NAME_SECTION_BULK_B1600_LIGHT"),
+		},
+		emissions = { noise = { score = 3, }, pollution = { score = 0, }, },
+		extent = { bbMax = { 2, 0.8, 1.4, }, bbMin = { -2, -0.8, 0, }, },
+		labelList = { labels = { }, },
+		landVehicle = {
+			engines = { { power = 65, tractiveEffort = 13, type = "ELECTRIC", }, },
+			topSpeed = 3.0,
+			weightEmpty = 550,
+			weightMaxPayload = 8000,
+		},
+		loadIndicator = {
+			configs = {
+				bay_0 = {
+					cargoBay = {
+						bbMax = { 1.8, 0.59, 1.443, },
+						bbMin = { -1.8, -0.59, 1.04, },
+						capacity = 32,
+						cargoFormats = { "RECT_7x1_8", },
+						childId = "RootNode",
+						gridSize = { },
+						sizePolicy = "STRETCH",
+						type = "LEVEL",
+					},
+				},
+				heap_0 = {
+					cargoSlots = {
+						capacity = 32,
+						configurations = {
+							{ { }, { 0, }, { 1, }, { 2, }, { 3, }, { 4, }, { 5, }, { 6, }, { 7, }, { 8, }, { 9, }, { 10, }, { 11, }, { 12, }, { 13, }, { 14, }, { 15, }, { 16, }, { 17, }, { 18, }, { 19, }, { 20, }, { 21, }, { 22, }, { 23, }, { 24, }, { 25, }, { 26, }, { 27, }, { 28, }, { 29, }, { 30, }, { 31, }, },
+						},
+					},
+				},
+			},
+			slots = {
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_LOW", },
+				randomId = 0,
+				transf = { 0.140573, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_LOW", },
+				randomId = 0,
+				transf = { 0.281145, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_LOW", },
+				randomId = 0,
+				transf = { 0.421718, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_LOW", },
+				randomId = 0,
+				transf = { 0.562290, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_LOW", },
+				randomId = 0,
+				transf = { 0.702863, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_LOW", },
+				randomId = 0,
+				transf = { 0.843436, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_LOW", },
+				randomId = 0,
+				transf = { 0.984008, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_MID", },
+				randomId = 0,
+				transf = { 0.549547, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_MID", },
+				randomId = 0,
+				transf = { 0.618240, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_MID", },
+				randomId = 0,
+				transf = { 0.686933, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_MID", },
+				randomId = 0,
+				transf = { 0.755627, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_MID", },
+				randomId = 0,
+				transf = { 0.824320, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_MID", },
+				randomId = 0,
+				transf = { 0.893013, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_MID", },
+				randomId = 0,
+				transf = { 0.961707, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_HIGH", },
+				randomId = 0,
+				transf = { 0.609924, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_HIGH", },
+				randomId = 0,
+				transf = { 0.650585, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_HIGH", },
+				randomId = 0,
+				transf = { 0.691247, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_HIGH", },
+				randomId = 0,
+				transf = { 0.731908, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_HIGH", },
+				randomId = 0,
+				transf = { 0.772570, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_HIGH", },
+				randomId = 0,
+				transf = { 0.813231, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_HIGH", },
+				randomId = 0,
+				transf = { 0.853893, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_HIGH", },
+				randomId = 0,
+				transf = { 0.894555, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_HIGH", },
+				randomId = 0,
+				transf = { 0.935216, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_HIGH", },
+				randomId = 0,
+				transf = { 0.975878, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_FULL", },
+				randomId = 0,
+				transf = { 0.781250, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_FULL", },
+				randomId = 0,
+				transf = { 0.812500, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_FULL", },
+				randomId = 0,
+				transf = { 0.843750, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_FULL", },
+				randomId = 0,
+				transf = { 0.875000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_FULL", },
+				randomId = 0,
+				transf = { 0.906250, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_FULL", },
+				randomId = 0,
+				transf = { 0.937500, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_FULL", },
+				randomId = 0,
+				transf = { 0.968750, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			{
+				group = "body",
+				models = { "#LH_HEAP_B1600_FULL", },
+				randomId = 0,
+				transf = { 1.000000, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.006, 1, },
+			},
+			},
+		},
+		maintenance = { lifespan = 29220, runningCosts = -1, },
+		roadVehicle = {
+			config = {
+				axles = { "w2", },
+				fakeBogies = {
+					{ { group = "RootNode", offset = 0, position = 0, }, },
+					{ { group = "RootNode", offset = 0, position = 0, }, },
+				},
+				steeringParts = { "g1", },
+				wheels = { "w1", },
+			},
+		},
+		seatProvider = { crewModels = { }, drivingLicense = "TRUCK", renderDistance = 300, seats = { }, },
+		soundConfig = { soundSet = { name = "/longhaul/sound/longhaul_section.snd", }, },
+		transformatorConfig = {
+			skipFromLod = 1,
+			transformator = { name = "::/vehicle/shared/default_road.trf", },
+		},
+		transportVehicle = {
+			carrier = "ROAD",
+			compartments = {
+				{
+					loadConfigs = {
+						{
+							cargoEntry = {
+								capacity = 32,
+								cargoTypeSet = {
+									cargoClassesExcluded = { },
+									cargoClassesIncluded = { },
+									cargoTypesExcluded = { },
+									cargoTypesIncluded = { "::/cargos/cement/cement.cargo", "::/cargos/clay/clay.cargo", "::/cargos/coal/coal.cargo", "::/cargos/fertilizer/fertilizer.cargo", "::/cargos/grain/grain.cargo", "::/cargos/iron_ore/iron_ore.cargo", "::/cargos/sand/sand.cargo", "::/cargos/sawdust/sawdust.cargo", "::/cargos/stone/stone.cargo", },
+								},
+								loadIndicator = "heap_0",
+								seats = { },
+							},
+							toHide = { },
+						},
+						{
+							cargoEntry = {
+								capacity = 32,
+								cargoTypeSet = {
+									cargoClassesExcluded = { },
+									cargoClassesIncluded = { "BULK", },
+									cargoTypesExcluded = { "::/cargos/cement/cement.cargo", "::/cargos/clay/clay.cargo", "::/cargos/coal/coal.cargo", "::/cargos/fertilizer/fertilizer.cargo", "::/cargos/grain/grain.cargo", "::/cargos/iron_ore/iron_ore.cargo", "::/cargos/sand/sand.cargo", "::/cargos/sawdust/sawdust.cargo", "::/cargos/stone/stone.cargo", },
+									cargoTypesIncluded = { },
+								},
+								loadIndicator = "bay_0",
+								seats = { },
+							},
+							toHide = { },
+						},
+					},
+				},
+			},
+			engineTransportModes = { "TRUCK", },
+			filterTags = { "bws_longhaul", },
+			loadSpeed = 16,
+			transportModes = { "TRUCK", },
+		},
+	},
+	version = 2,
+}
+end

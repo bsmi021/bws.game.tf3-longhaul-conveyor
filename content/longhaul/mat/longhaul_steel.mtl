@@ -1,0 +1,34 @@
+function data()
+return {
+	__version = "",
+	order = 0,
+	params = {
+		light_receiver = {
+			fragmentProperties = {
+				{ isLegacyMaterial = false, lightMask = 2, },
+			},
+		},
+		map_albedo = {
+			fragmentSamplers = {
+				albedoTex = { fileName = "tex/longhaul_alb.dds", type = "TWOD", wrapS = "REPEAT", wrapT = "REPEAT", },
+			},
+		},
+		map_metal_gloss_ao = {
+			fragmentSamplers = {
+				metalGlossAoTex = { fileName = "tex/longhaul_mga.dds", type = "TWOD", wrapS = "REPEAT", wrapT = "REPEAT", },
+			},
+		},
+		map_normal = {
+			fragmentSamplers = {
+				normalTex = { fileName = "tex/longhaul_nrm.dds", redGreen = true, type = "TWOD", wrapS = "REPEAT", wrapT = "REPEAT", },
+			},
+		},
+		texcoord_scale = {
+			fragmentProperties = {
+				{ texCoordScale = 1, },
+			},
+		},
+	},
+	type = "PHYSICAL_NRML_MAP",
+}
+end

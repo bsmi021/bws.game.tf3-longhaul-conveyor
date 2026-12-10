@@ -1,0 +1,46 @@
+function data()
+return {
+	boundingInfo = { bbMax = { 7.020, 12.820, 4.675, }, bbMin = { -7.020, -6.300, -0.050, }, },
+	collider = { params = { }, type = "NONE", },
+	lods = {
+		{
+			node = {
+				children = {
+					{ materials = { "mat/longhaul_steel.mtl", }, mesh = "msh/terminal_hall_lod0.msh", name = "hall", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, }, },
+					{ materials = { "mat/longhaul_lights.mtl", }, mesh = "msh/terminal_lights_lod0.msh", name = "lights", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, }, },
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 0,
+			visibleTo = 400,
+		},
+		{
+			node = {
+				children = {
+					{ materials = { "mat/longhaul_steel.mtl", }, mesh = "msh/terminal_hall_lod1.msh", name = "hall", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, }, },
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 400,
+			visibleTo = 2000,
+		},
+	},
+	metadata = {
+		lightSourceList = {
+			lights = {
+				{ angleMax = 65, angleMin = 0, color = { 0.878431, 0.698206, 0.384098, }, fromTime = 17.5, invertMask = true, lightId = "", mask = 0, meshId = "", mode = "LIGHT", radius = 7, strength = 1, toTime = 6.5, transf = { 0, 0, -1, 0, 0, 1, 0, 0, 1, 0, 0, 0, -3.5, -3, 3.2, 1, }, type = "SPOT", visibleFrom = -1, visibleTo = -1, },
+				{ angleMax = 65, angleMin = 0, color = { 0.878431, 0.698206, 0.384098, }, fromTime = 17.5, invertMask = true, lightId = "", mask = 0, meshId = "", mode = "LIGHT", radius = 7, strength = 1, toTime = 6.5, transf = { 0, 0, -1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 3.5, -3, 3.2, 1, }, type = "SPOT", visibleFrom = -1, visibleTo = -1, },
+				{ angleMax = 65, angleMin = 0, color = { 0.878431, 0.698206, 0.384098, }, fromTime = 17.5, invertMask = true, lightId = "", mask = 0, meshId = "", mode = "LIGHT", radius = 7, strength = 1, toTime = 6.5, transf = { 0, 0, -1, 0, 0, 1, 0, 0, 1, 0, 0, 0, -3.5, 3, 3.2, 1, }, type = "SPOT", visibleFrom = -1, visibleTo = -1, },
+				{ angleMax = 65, angleMin = 0, color = { 0.878431, 0.698206, 0.384098, }, fromTime = 17.5, invertMask = true, lightId = "", mask = 0, meshId = "", mode = "LIGHT", radius = 7, strength = 1, toTime = 6.5, transf = { 0, 0, -1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 3.5, 3, 3.2, 1, }, type = "SPOT", visibleFrom = -1, visibleTo = -1, },
+				{ angleMax = 65, angleMin = 0, color = { 0.878431, 0.698206, 0.384098, }, fromTime = 17.5, invertMask = true, lightId = "", mask = 0, meshId = "", mode = "LIGHT", radius = 7, strength = 1, toTime = 6.5, transf = { 0, 0, -1, 0, 0, 1, 0, 0, 1, 0, 0, 0, -3.5, 9, 3.2, 1, }, type = "SPOT", visibleFrom = -1, visibleTo = -1, },
+				{ angleMax = 65, angleMin = 0, color = { 0.878431, 0.698206, 0.384098, }, fromTime = 17.5, invertMask = true, lightId = "", mask = 0, meshId = "", mode = "LIGHT", radius = 7, strength = 1, toTime = 6.5, transf = { 0, 0, -1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 3.5, 9, 3.2, 1, }, type = "SPOT", visibleFrom = -1, visibleTo = -1, },
+				{ angleMax = 70, angleMin = 0, color = { 0.878431, 0.698206, 0.384098, }, fromTime = 17.5, invertMask = true, lightId = "", mask = 0, meshId = "", mode = "LIGHT", radius = 10, strength = 1, toTime = 6.5, transf = { 0, 0, -1, 0, 0, 1, 0, 0, 1, 0, 0, 0, -5.4, -6.3, 3.35, 1, }, type = "SPOT", visibleFrom = -1, visibleTo = -1, },
+				{ angleMax = 70, angleMin = 0, color = { 0.878431, 0.698206, 0.384098, }, fromTime = 17.5, invertMask = true, lightId = "", mask = 0, meshId = "", mode = "LIGHT", radius = 10, strength = 1, toTime = 6.5, transf = { 0, 0, -1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 5.4, -6.3, 3.35, 1, }, type = "SPOT", visibleFrom = -1, visibleTo = -1, },
+			},
+		},
+	},
+	version = 2,
+}
+end

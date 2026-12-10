@@ -1,0 +1,60 @@
+function data()
+return {
+	-- written by tools/build_bridge.py
+	boundingInfo = {
+		bbMax = { 4.015, 2.300, 0.090, },
+		bbMin = { -0.015, -2.300, -1.050, },
+	},
+	collider = {
+		params = { halfExtents = { 2.015, 2.300, 0.570, }, },
+		transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2, 0, -0.48, 1, },
+		type = "BOX",
+	},
+	lods = {
+		{
+			node = {
+				children = {
+					{
+						children = {
+							{ name = "lh_deck_bone_start", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, }, },
+							{ name = "lh_deck_bone_mid", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2, 0, 0, 1, }, },
+							{ name = "lh_deck_bone_end", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4, 0, 0, 1, }, },
+						},
+						name = "lh_deck_rig",
+						skin = "msh/lh_deck_span_lod0.msh",
+						skinMaterials = { "/longhaul/mat/longhaul_steel_skin.mtl", },
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 0,
+			visibleTo = 250,
+		},
+		{
+			node = {
+				children = {
+					{
+						children = {
+							{ name = "lh_deck_bone_start", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, }, },
+							{ name = "lh_deck_bone_mid", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2, 0, 0, 1, }, },
+							{ name = "lh_deck_bone_end", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4, 0, 0, 1, }, },
+						},
+						name = "lh_deck_rig",
+						skin = "msh/lh_deck_span_lod1.msh",
+						skinMaterials = { "/longhaul/mat/longhaul_steel_skin.mtl", },
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 250,
+			visibleTo = 1500,
+		},
+	},
+	metadata = { },
+	version = 2,
+}
+end

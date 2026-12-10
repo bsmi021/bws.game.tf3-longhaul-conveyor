@@ -1,0 +1,40 @@
+function data()
+return {
+	-- written by tools/build_bridge.py
+	boundingInfo = {
+		bbMax = { 0.200, 2.100, -1.050, },
+		bbMin = { -0.200, -2.100, -1.945, },
+	},
+	collider = {
+		params = { halfExtents = { 0.200, 2.100, 0.447, }, },
+		transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, -1.49728, 1, },
+		type = "BOX",
+	},
+	lods = {
+		{
+			node = {
+				children = {
+					{ materials = { "/longhaul/mat/longhaul_steel.mtl", }, mesh = "msh/lh_bent_head_lod0.msh", name = "lh_bent_head", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, }, },
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 0,
+			visibleTo = 300,
+		},
+		{
+			node = {
+				children = {
+					{ materials = { "/longhaul/mat/longhaul_steel.mtl", }, mesh = "msh/lh_bent_head_lod1.msh", name = "lh_bent_head", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, }, },
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 300,
+			visibleTo = 1500,
+		},
+	},
+	metadata = { },
+	version = 2,
+}
+end

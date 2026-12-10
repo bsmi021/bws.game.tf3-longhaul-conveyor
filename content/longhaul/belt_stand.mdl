@@ -1,0 +1,61 @@
+function data()
+return {
+	boundingInfo = {
+		bbMax = { 1.055, 4.075, 1.125, },
+		bbMin = { -1.055, 0.125, -0.050, },
+	},
+	collider = { params = { }, type = "NONE", },
+	lods = {
+		{
+			node = {
+				children = {
+					{
+						materials = { "mat/longhaul_steel.mtl", },
+						mesh = "msh/belt_stand_lod0.msh",
+						name = "belt_stand",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 0,
+			visibleTo = 150,
+		},
+		{
+			node = {
+				children = {
+					{
+						materials = { "mat/longhaul_steel.mtl", },
+						mesh = "msh/belt_stand_lod1.msh",
+						name = "belt_stand",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 150,
+			visibleTo = 500,
+		},
+		{
+			node = {
+				children = {
+					{
+						materials = { "mat/longhaul_steel.mtl", },
+						mesh = "msh/belt_stand_lod2.msh",
+						name = "belt_stand",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 500,
+			visibleTo = 1500,
+		},
+	},
+	metadata = { },
+	version = 2,
+}
+end

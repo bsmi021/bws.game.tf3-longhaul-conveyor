@@ -1,0 +1,29 @@
+function data()
+return {
+	__version = "",
+	order = 0,
+	params = {
+		emissive_scale = {
+			fragmentProperties = {
+				{ emissiveScale = { 12, 12, 12, }, },
+			},
+		},
+		light_receiver = {
+			fragmentProperties = {
+				{ isLegacyMaterial = false, lightMask = 2, },
+			},
+		},
+		map_emissive = {
+			fragmentSamplers = {
+				emissiveTex = { fileName = "tex/longhaul_light.dds", type = "TWOD", },
+			},
+		},
+		polygon_offset = {
+			fragmentProperties = {
+				{ factor = -1, units = -5, },
+			},
+		},
+	},
+	type = "EMISSIVE",
+}
+end

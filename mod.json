@@ -1,0 +1,11 @@
+{
+    "modId": "bws_longhaul",
+    "revision": 1,
+    "severityAdd": "None",
+    "severityRemove": "Critical",
+    "visible": true,
+    "cosmetic": false,
+    "dependencies": null,
+    "incompatibilities": null,
+    "params": null
+}

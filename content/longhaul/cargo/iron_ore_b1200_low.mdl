@@ -1,0 +1,70 @@
+-- iron_ore heap on a Longhaul B1200 trough, fill stage low. Written by tools/build_heaps.py.
+function data()
+return {
+	boundingInfo = { bbMax = { 1.900, 0.371, 0.184, }, bbMin = { -1.900, -0.371, 0, }, },
+	collider = { params = { }, type = "NONE", },
+	lods = {
+		{
+			node = {
+				children = {
+					{
+						materials = { "::/cargos/shared/mat/cargo_iron_ore.mtl", },
+						mesh = "msh/heap_b1200_low_lod0.msh",
+						name = "heap",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 0,
+			visibleTo = 150,
+		},
+		{
+			node = {
+				children = {
+					{
+						materials = { "::/cargos/shared/mat/cargo_iron_ore.mtl", },
+						mesh = "msh/heap_b1200_low_lod1.msh",
+						name = "heap",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 150,
+			visibleTo = 500,
+		},
+		{
+			node = {
+				children = {
+					{
+						materials = { "::/cargos/shared/mat/cargo_iron_ore.mtl", },
+						mesh = "msh/heap_b1200_low_lod2.msh",
+						name = "heap",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 500,
+			visibleTo = 1000,
+		},
+	},
+	metadata = {
+		cargoModel = {
+			cargoTypeSet = {
+				cargoClassesExcluded = { },
+				cargoClassesIncluded = { },
+				cargoTypesExcluded = { },
+				cargoTypesIncluded = { "::/cargos/iron_ore/iron_ore.cargo", },
+			},
+			formats = { "LH_HEAP_B1200_LOW", },
+		},
+		categoryList = { categories = { }, },
+	},
+	version = 2,
+}
+end
