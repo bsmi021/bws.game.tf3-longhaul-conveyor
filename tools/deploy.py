@@ -1,4 +1,7 @@
-"""Check every file reference in the mod, then copy it into the game's local mods folder."""
+"""Check every file reference in the mod, then copy it into the game's local mods folder.
+
+--staging copies into local/staging_area instead, ready for Mod Hub > My Mods > Upload.
+"""
 import pathlib
 import re
 import shutil
@@ -21,6 +24,9 @@ def mods_dir():
 
 
 MODS = mods_dir()
+if "--staging" in sys.argv:
+    MODS = MODS.parent / "staging_area"
+KEEP = {"mod.io_fileid.txt"}   # written by the game after an upload; it links later uploads to the same mod.io entry
 SRC = pathlib.Path(__file__).resolve().parent.parent
 CONTENT = SRC / "content"
 
@@ -85,6 +91,6 @@ for name in ("mod.json", "strings.json"):
 for sub in ("_metadata", "content"):
     shutil.copytree(SRC / sub, dest / sub, dirs_exist_ok=True)
     for old in sorted((dest / sub).rglob("*"), reverse=True):   # mirror: drop files this build no longer has
-        if not (SRC / sub / old.relative_to(dest / sub)).exists():
+        if old.name not in KEEP and not (SRC / sub / old.relative_to(dest / sub)).exists():
             old.unlink() if old.is_file() else old.rmdir()
 print("copied to", dest, "-", sum(1 for p in dest.rglob("*") if p.is_file()), "files")

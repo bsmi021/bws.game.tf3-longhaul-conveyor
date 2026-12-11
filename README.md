@@ -68,6 +68,15 @@ python deploy.py              # checks every file reference, copies to the game'
 
 `deploy.py` finds the game's local mods folder under Steam on its own; set `TF3_MODS_DIR` to point it somewhere else.
 
+## Publish to the Mod Hub
+
+1. Raise `revision` in `mod.json` (for an update).
+2. `python tools/deploy.py --staging` copies the mod into `local/staging_area`.
+3. In game: **Mod Hub > My Mods**, select Longhaul, check details and images, **Upload**. The game validates the mod first.
+4. After the first upload, copy `_metadata/mod.io_fileid.txt` from the staging folder into this repo and commit it: it links later uploads to the same mod.io entry.
+
+Store text and tags live in `_metadata/modinfo.json`; the cover is `_metadata/0.png` and gallery images `1.png`, `2.png`... (1920 x 1080).
+
 ## Author
 
 bsmi021

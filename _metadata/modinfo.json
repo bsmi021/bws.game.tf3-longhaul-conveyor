@@ -5,8 +5,13 @@
             "role": "CREATOR"
         }
     ],
-    "description": "Long-distance twin belt conveyor. Preview build: one belt piece to check the look in game.",
-    "name": "Longhaul Conveyor (preview)",
-    "tags": [],
+    "name": "Longhaul Conveyor",
+    "summary": "Long-distance belt conveyor: lay belts like roads, build terminals, run bulk and packaged cargo.",
+    "description": "A long-distance belt conveyor. Lay a Longhaul Belt across the map like a road, put a Longhaul Terminal at each end, buy conveyor sections at the terminal's depot and run cargo between industries.\n\n- 3 belt speeds: Light 3.0 m/s (1880), Standard 4.5 m/s (1925), High-speed 6.5 m/s (1965). Climbs up to 28 %, curves down to 80 m radius.\n- 18 sections: Bulk (coal, ore, stone, sand, grain, cement...) and Unit (goods and flat loads) in B800, B1200 and B1600 widths.\n- Longhaul Terminal with its own depot; Longhaul Steel Trestle bridge.\n- Stands every 4 m, lamps every 24 m, belt sections close up into one continuous belt.\n- Translated into 13 languages.\n\nLiquids never ride a belt. Removing the mod from a save that uses it breaks that save.",
+    "tags": [
+        "Road",
+        "Road Station",
+        "Bridge"
+    ],
     "url": ""
 }
