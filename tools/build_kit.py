@@ -33,13 +33,13 @@ def hall(lod=0):
     h, plinth = 4.2, 0.6
     clad = lambda c, s: m.box(c, s, "cladding")
     for x in (-6.6, 6.6):                                                   # side walls
-        m.box((x, 3.4, plinth / 2), (0.32, 17.6, plinth), "concrete")
-        clad((x, 3.4, (plinth + h) / 2), (0.26, 17.6, h - plinth))
+        m.box((x, 3.225, plinth / 2), (0.32, 17.95, plinth), "concrete")
+        clad((x, 3.225, (plinth + h) / 2), (0.26, 17.95, h - plinth))
     m.box((0, 12.45, plinth / 2), (13.5, 0.32, plinth), "concrete")       # back wall
     clad((0, 12.45, (plinth + h) / 2), (13.5, 0.26, h - plinth))
-    for x in (-4.4, 4.4):                                                   # front piers either side of the gate
-        m.box((x, -5.85, plinth / 2), (4.0, 0.32, plinth), "concrete")
-        clad((x, -5.85, (plinth + h) / 2), (4.0, 0.26, h - plinth))
+    for x in (-4.55, 4.55):                                                 # front piers: gate to side wall, no corner gap
+        m.box((x, -5.85, plinth / 2), (4.3, 0.32, plinth), "concrete")
+        clad((x, -5.85, (plinth + h) / 2), (4.3, 0.26, h - plinth))
     clad((0, -5.85, 3.7), (4.8, 0.26, 1.0))                                # lintel over the gate
     m.box((0, 3.4, h + 0.12), (14.0, 18.2, 0.24), "galv")                  # roof deck
     for x in (-6.95, 6.95):                                                 # parapet
