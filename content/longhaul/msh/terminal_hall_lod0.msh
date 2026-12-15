@@ -3,18 +3,18 @@ return {
 	subMeshes = {
 		{
 			indices = {
-				normal = { count = 11520, offset = 31824, },
-				position = { count = 11520, offset = 8784, },
-				tangent = { count = 11520, offset = 43344, },
-				uv0 = { count = 11520, offset = 20304, },
+				normal = { count = 11520, offset = 31760, },
+				position = { count = 11520, offset = 8720, },
+				tangent = { count = 11520, offset = 43280, },
+				uv0 = { count = 11520, offset = 20240, },
 			},
 		},
 	},
 	vertexAttr = {
-		normal = { count = 72, numComp = 3, offset = 8616, },
-		position = { count = 7632, numComp = 3, offset = 0, },
-		tangent = { count = 96, numComp = 4, offset = 8688, },
-		uv0 = { count = 984, numComp = 2, offset = 7632, },
+		normal = { count = 72, numComp = 3, offset = 8552, },
+		position = { count = 7584, numComp = 3, offset = 0, },
+		tangent = { count = 96, numComp = 4, offset = 8624, },
+		uv0 = { count = 968, numComp = 2, offset = 7584, },
 	},
 }
 end

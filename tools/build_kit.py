@@ -55,9 +55,9 @@ def hall(lod=0):
             m.box((x, y, h / 2), (0.22, 0.22, h + 0.1), "frame")
         m.box((x, 3.4, 3.25), (0.04, 16.0, 0.7), "glass")                  # window band
         m.box((x, 3.4, 2.85), (0.1, 16.2, 0.08), "frame")                  # sill
-    for x in (-2.55, 2.55):                                                 # hazard-striped gate jambs
-        m.box((x, -5.9, 1.55), (0.3, 0.38, 3.1), "warning")
-    m.box((0, -5.9, 3.15), (4.8, 0.36, 0.14), "warning")                   # and header
+    for x in (-2.55, 2.55):                                                 # hazard-striped gate jambs, up to the header
+        m.box((x, -5.9, 1.54), (0.3, 0.38, 3.08), "warning")
+    m.box((0, -5.9, 3.15), (5.4, 0.38, 0.14), "warning")                   # header over both jambs, flush faces
     for y in (-3.0, 0.0, 3.0, 6.0, 9.0):                                    # roof trusses
         m.box((0, y, h - 0.15), (13.0, 0.18, 0.12), "frame")
         m.box((0, y, h - 0.85), (13.0, 0.18, 0.12), "frame")

@@ -1,6 +1,6 @@
 {
     "modId": "bws_longhaul",
-    "revision": 1,
+    "revision": 2,
     "severityAdd": "None",
     "severityRemove": "Critical",
     "visible": true,
