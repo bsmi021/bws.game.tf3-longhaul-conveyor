@@ -474,8 +474,8 @@ def textures():
 
 
 def light_texture():
-    """Warm white for the emissive lamps (one colour, the mesh UVs do not matter)."""
-    return Image.new("RGB", (16, 16), (255, 226, 170))
+    """Warm white for the emissive lamps (one colour, the mesh UVs do not matter). The game halves it and rejects 8x8, so keep it at 64."""
+    return Image.new("RGB", (64, 64), (255, 226, 170))
 
 
 LAMP_MDL = """function data()
