@@ -8,6 +8,7 @@ A long-distance belt conveyor for **Transport Fever 3**. Lay a belt across the m
 |---|---|
 | **Longhaul Belt** (Light, Standard, High-speed) | Twin-strand belt laid like a road: 3.0, 4.5 or 6.5 m/s. Climbs at most 28 %, curves no tighter than 80 m radius. Stands every 4 m, lamps every 24 m. Only Longhaul sections run on it. |
 | **Longhaul Terminal** | Loads and unloads sections. Connect a belt at the snap point by the gate; sections are bought at the terminal's own depot. Takes bulk and unit loads, never liquids. |
+| **Longhaul Warehouses** (Bulk, Unit) | Store conveyor cargo next to a terminal, with the game's own stock window and statistics. |
 | **Longhaul Steel Trestle** | A steel bridge for belts crossing valleys, roads and rivers. |
 | **Sections** (18) | The "vehicles" that carry the cargo, in 4 m sections that close up into one continuous belt. |
 
@@ -22,11 +23,29 @@ Two cargo families x three belt widths x three speed tiers.
 
 Capacity is units per 4 m section. Each section runs at its belt's speed.
 
+**Terminals built before revision 4:** with many sections on one line, new sections could block each other at the terminal's gate. New terminals no longer do this. An old one keeps its lanes until it is rebuilt: open its options and change the belt type there (and back, if you like).
+
+### Warehouses
+
+| | Stores | Bays | Capacity | Cost / upkeep |
+|---|---|---|---|---|
+| **Longhaul Bulk Warehouse** | What bulk sections carry: coal, ore, stone, sand, grain, cement... | 3 | 600 (200 per bay) | 360,000 / 60,000 |
+| **Longhaul Unit Warehouse** | What unit sections carry: goods (2 bays) and flat loads (2 bays); not liquids, vehicles or heavy machines | 4 | 600 (150 per bay) | 360,000 / 60,000 |
+
+They are native game warehouses, so storing, the stock window and the statistics are the game's own.
+
+1. Open **Conveyors** (or **Warehouses**) in the build menu and place the warehouse next to a Longhaul Terminal, inside the terminal's catchment area (120 m). Its open front snaps to a road.
+2. Run a conveyor line from an industry's terminal to this one. Cargo unloads into the warehouse.
+3. A second line from the same terminal (belt), or from any truck or rail station that reaches the warehouse, takes it onward.
+
+Each bay holds one cargo type at a time, and a cargo that finds no free bay cannot unload: use at most as many cargo types as there are bays. To reserve a bay, click a cargo icon in the warehouse window's stock list.
+
 ### Eras
 
 | From | Unlocks |
 |---|---|
 | 1880 | Light belt, B800 sections |
+| 1900 | Warehouses |
 | 1925 | Standard belt, B1200 sections |
 | 1955 | B1600 sections |
 | 1965 | High-speed belt |
@@ -57,12 +76,16 @@ python build_kit.py           # terminal hall, 18 sections
 python build_bridge.py        # steel trestle
 blender -b -P make_bridge_icon.py -- <absolute out dir>
 python make_bridge_icon.py <out dir>
+python build_warehouse.py     # two warehouses
+blender -b -P make_warehouse_icons.py -- <absolute out dir>
+python make_warehouse_icons.py <same out dir>
 python build_belts.py
 python build_strings.py
 python make_sounds.py
 blender -b -P make_vehicle_icons.py -- <absolute out dir>
 python convert_vehicle_icons.py <same out dir>
 python test_scripts.py        # offline checks
+python deploy.py --check      # checks every file reference, copies nothing
 python deploy.py              # checks every file reference, copies to the game's mods folder
 ```
 

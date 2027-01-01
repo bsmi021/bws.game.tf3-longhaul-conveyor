@@ -53,6 +53,131 @@ function _(s) return s end
 """
 
 
+# cargo classes of the base game's cargo files (build 40464); test_warehouses compares them with the installed game if present
+GAME_CARGOS = pathlib.Path("C:/Program Files (x86)/Steam/steamapps/common/Transport Fever 3/base/content/cargos")
+
+
+def base_cargos():
+    """{cargo type: classes} read from the installed game."""
+    import re
+    import zipfile
+    out = {}
+    for z in sorted(GAME_CARGOS.glob("*.zip")):
+        zf = zipfile.ZipFile(z)
+        for n in zf.namelist():
+            if n.endswith(".cargo.lua"):
+                m = re.search(r"cargoClasses = \{([^}]*)\}", zf.read(n).decode("utf8"))
+                if m:
+                    out["::/cargos/" + n[:-4]] = set(re.findall(r'"([A-Z]+)"', m.group(1)))
+    return out
+
+
+def test_warehouses(check, mod_root, en):
+    """The two warehouses: native keys, exactly the cargo the sections carry, indicators in range, pinned cargo kept."""
+    import re
+    import tiers
+    import tf3mesh
+    lh = mod_root / "content" / "longhaul"
+    cargos = base_cargos()
+    if cargos:
+        check(len(cargos) > 30, "base cargo types read from the game: %d" % len(cargos))
+    else:
+        print("SKIP the stored cargo types: Transport Fever 3 is not installed here")
+    accepts = lambda inc, exc: {c for c, classes in cargos.items() if classes & set(inc) and c not in exc}
+    terminal = (ROOT / "longhaul_terminal.con.lua").read_text(encoding="utf8")
+
+    for w in tiers.warehouses():
+        tag = w["stem"]
+        lua = lupa.LuaRuntime(unpack_returned_tuples=True)
+        lua.execute(STUBS)
+        # real numbers for the transforms (the base mat4 is Teal): turn about z, then move; row-major, translation last
+        lua.execute("""
+            local mat, vec = require "mat4", require "vec3"
+            vec.degToRad = function(x, y, z) return { math.rad(x), math.rad(y), math.rad(z) } end
+            mat.rotZYXTransl = function(r, t)
+                assert(r[2] == 0 and r[3] == 0)
+                local c, s = math.cos(r[1]), math.sin(r[1])
+                return { c, s, 0, 0, -s, c, 0, 0, 0, 0, 1, 0, t[1], t[2], t[3], 1 }
+            end""")
+        names = []
+        lua.globals()["_"] = lambda key: names.append(key) or en[key]
+        lua.execute((lh / "warehouse" / (tag + ".con.lua")).read_text(encoding="utf8"))
+        con = lua.globals().data()
+        lua.execute((lh / "warehouse" / "longhaul_warehouse.script.lua").read_text(encoding="utf8"))
+        update = lua.globals().data()["updateFn"]
+        cap = con["updateScript"]["params"]
+        res = update(cap, lua.table())
+        sub = res["subconstructions"][1]
+        required = ("models", "terrainAlignmentLists", "groundFaces", "laneLists", "stocks", "colliders",
+                    "metadata", "emissionEmitter", "warehouse")
+        check(not [k for k in required if sub[k] is None] and sub["station"] is None and res["models"] is not None,
+              tag + ": all keys of a base warehouse, no station")
+        stocks = [sub["stocks"][i] for i in sub["stocks"]]
+        check(all(s["type"] == "STORAGE_STOCK" and s["mixedTypes"] is False and s["cargoType"] is None for s in stocks)
+              and [s["tag"] for s in stocks] == [1001 + i for i in range(len(stocks))], tag + ": storage stocks, one tag per bay")
+        check([list(s["cargoTypes"]["cargoClassesIncluded"].values()) for s in stocks] == [[c] for c in w["bays"]]
+              and [s["capacity"] for s in stocks] == [w["bay_capacity"]] * len(w["bays"]),
+              "%s: bays %s x %d units" % (tag, "/".join(w["bays"]), w["bay_capacity"]))
+        check(all(list(s["cargoTypes"]["cargoTypesExcluded"].values()) == list(w["excluded_types"]) for s in stocks),
+              tag + ": every bay has the exclusions")
+        if cargos:
+            stored = set()
+            for s in stocks:
+                ct = s["cargoTypes"]
+                stored |= accepts(list(ct["cargoClassesIncluded"].values()), list(ct["cargoTypesExcluded"].values()))
+            family = tiers.FAMILIES[w["family"]]
+            check(stored == accepts(family["classes"], family["excluded_types"]) and stored,
+                  "%s stores exactly the %d cargo types its sections carry" % (tag, len(stored)))
+            check(not [c for c in stored if cargos[c] & {"LIQUID", "PASSENGERS"} or "vehicles" in c or "machines" in c],
+                  tag + " stores no liquids, passengers, vehicles or machines")
+        n_models = len(sub["models"])
+        used = [i for s in stocks for i in s["loadIndicators"].values()]
+        check(sorted(used) == list(range(1, n_models)) and all(
+            sub["models"][i + 1]["id"] == cap["indicator"]
+            for s in stocks for i in s["loadIndicators"].values()),
+            "%s: %d load indicators, 0-based, each owned by one bay" % (tag, len(used)))
+        coal = "::/cargos/coal/coal.cargo"
+        pinned = update(cap, lua.table_from({"tagToCargoType": lua.table_from({1002: coal})}))["subconstructions"][1]["stocks"]
+        check([pinned[i]["cargoType"] for i in pinned] == [None, coal] + [None] * (len(stocks) - 2),
+              tag + ": a cargo type fixed in the stock window goes to that bay only")
+        xs = [abs(v[1]) for v in sub["groundFaces"][1]["face"].values()]
+        ys = [v[2] for v in sub["groundFaces"][1]["face"].values()]
+        pools, _ = tf3mesh.read((lh / ("msh/warehouse_%s_lod0.msh" % w["family"])).read_text(),
+                                (lh / ("msh/warehouse_%s_lod0.msh.blob" % w["family"])).read_bytes())
+        p = pools["position"]
+        check(max(map(abs, p[0::3])) <= max(xs) and min(ys) <= min(p[1::3]) and max(p[1::3]) <= max(ys) and min(p[2::3]) >= -0.1,
+              tag + ": building stands inside its paved site")
+        nodes = [n[1] for n in sub["laneLists"][1]["nodes"].values()]
+        check(sub["laneLists"][1]["linkable"] and list(sub["laneLists"][1]["transportModes"].values()) == ["PERSON"]
+              and all(abs(n[1]) <= max(xs) and min(ys) <= n[2] < min(p[1::3]) for n in nodes),
+              tag + ": linkable footpaths on the forecourt")
+        ends = [nodes[k] for k in (0, 1, 2, 3)]
+        check(all([list(nodes[4 + k].values()) == list(e.values()) for k, e in ((0, ends[1]), (1, ends[3]))]),
+              tag + ": footpaths meet")
+        check(list(res["snapPoint"]["snapToBaseEdgeTypes"].values()) == ["STREET"], tag + ": snaps to a road")
+        d = con["description"]
+        check(all(not hasattr(v, "values") or all(isinstance(i, str) for i in v.values()) for v in cap.values()),
+              tag + ": script params are flat")
+        check(res["cost"] == w["cost"] == d["attributes"]["cost"][1] and res["maintenanceCost"] == w["upkeep"]
+              == d["attributes"]["maintenanceCost"][1] and con["availability"]["yearFrom"] == w["year"],
+              "%s: %d units, cost %d, upkeep %d, from %d" % (tag, w["capacity"], w["cost"], w["upkeep"], w["year"]))
+        check([list(d["cargoTypeSet"][k].values()) for k in ("cargoClassesIncluded", "cargoTypesExcluded")]
+              == [list(w["classes"]), list(w["excluded_types"])], tag + ": menu shows the same cargo set")
+        check(str(w["bay_capacity"]) in d["description"] and str(len(w["bays"])) in d["description"],
+              tag + ": description states its bays")
+        check([c["category"] for c in con["menuCategory"]["categories"].values()] == ["bws_longhaul_build", "warehouses"],
+              tag + ": in the Conveyors tab and the Warehouses menu")
+        check(all((lh / "warehouse" / (tag + s)).exists() for s in ("@2x.tga", "_preview.tga")), tag + ": icons present")
+        for m in {sub["models"][1]["id"], cap["indicator"]}:
+            if not m.startswith("::/"):
+                text = (mod_root / "content" / m[1:]).read_text(encoding="utf8")
+                lua.execute(text)
+                check(lua.globals().data()["version"] == 2 and all((lh / f).exists() for f in re.findall(r'mesh = "([^"]+)"', text)),
+                      "%s loads, meshes present" % m)
+        reach = int(re.search(r"catchmentRadius = (\d+)", terminal).group(1))
+        check(max(xs) + 7.0 < reach / 2, "%s: beside a terminal its forecourt is well inside the %d m catchment radius" % (tag, reach))
+
+
 def main():
     lua = lupa.LuaRuntime(unpack_returned_tuples=True)
     lua.execute(STUBS)
@@ -125,8 +250,8 @@ def main():
 
     check(node_pos(sl[2], n_in - 1) == node_pos(sl[3], 0), "way in ends where way out starts (the stop)")
     check(node_pos(dl[2], nodes(dl[2]) - 1)[:2] != node_pos(dl[1], 0)[:2] or True, "depot lanes present")
-    check(node_pos(dl[2], 0) == node_pos(sl[2], 2), "depot way in leaves the way in at (1,0)")
-    check(node_pos(dl[1], nodes(dl[1]) - 1) == node_pos(sl[3], 4), "depot way out joins the way out at (-1,0)")
+    check(node_pos(dl[1], nodes(dl[1]) - 1) == node_pos(sl[2], 4) == (5, 6, 0), "depot way out joins the way in before the stop: no turn at the gate")
+    check(node_pos(dl[2], 0) == node_pos(sl[3], 2) == (-5, 6, 0), "depot way in leaves the way out after the stop")
     # belt stub meets the lanes at the gate
     check(node_pos(sl[2], 0)[1] == -6 and node_pos(sl[3], n_out - 1)[1] == -6, "lanes start/end at the gate y=-6")
     # the section matrix (tools/tiers.py): every model loads with the real translations, topSpeed = belt lane speed,
@@ -283,6 +408,7 @@ def main():
             bad += idx != [1, 2, 3] or w[i + 3] != 0 or not 0.99 <= total <= 1.002
         bad += ji["count"] != pi["count"]
     check(bad == 0, "deck joint weights: bones 1-3 each listed, weights sum to 1, one per corner")
+    test_warehouses(check, mod_root, en)
     print("RESULT", "OK" if ok else "FAILED")
     return 0 if ok else 1
 

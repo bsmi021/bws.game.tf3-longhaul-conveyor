@@ -14,7 +14,11 @@
     "LH_BULK_DESC": "Troughed belt for bulk loads: coal, ore, stone, sand, grain, cement and the like.",
     "LH_UNIT_DESC": "Roller deck for packaged goods and flat loads. Not for liquids, vehicles or heavy machines.",
     "LH_SECTION_STATS": "Belt width %s mm, %s m/s, %s units per 4 m section.",
-    "LH_BRIDGE_NAME": "Longhaul Steel Trestle"
+    "LH_BRIDGE_NAME": "Longhaul Steel Trestle",
+    "LH_WH_BULK_NAME": "Longhaul Bulk Warehouse",
+    "LH_WH_UNIT_NAME": "Longhaul Unit Warehouse",
+    "LH_WH_BULK_DESC": "Open bunkers that store bulk loads: coal, ore, stone, sand, grain, cement and the like. %s bays of %s units; each bay holds one cargo type at a time. Build it next to a Longhaul Terminal, inside its catchment area.",
+    "LH_WH_UNIT_DESC": "Roller racks that store packaged goods and flat loads. Not for liquids, vehicles or heavy machines. %s bays of %s units, half for goods and half for flat loads; each bay holds one cargo type at a time. Build it next to a Longhaul Terminal, inside its catchment area."
   },
   "de": {
     "LH_MENU": "Förderbänder",
@@ -31,7 +35,11 @@
     "LH_BULK_DESC": "Muldengurt für Schüttgut: Kohle, Erz, Stein, Sand, Getreide, Zement und Ähnliches.",
     "LH_UNIT_DESC": "Rollenbahn für verpackte Güter und Flachgut. Nicht für Flüssigkeiten, Fahrzeuge oder schwere Maschinen.",
     "LH_SECTION_STATS": "Gurtbreite %s mm, %s m/s, %s Einheiten je 4-m-Abschnitt.",
-    "LH_BRIDGE_NAME": "Longhaul-Stahlgerüstbrücke"
+    "LH_BRIDGE_NAME": "Longhaul-Stahlgerüstbrücke",
+    "LH_WH_BULK_NAME": "Longhaul-Schüttgutlager",
+    "LH_WH_UNIT_NAME": "Longhaul-Stückgutlager",
+    "LH_WH_BULK_DESC": "Offene Bunker für Schüttgut: Kohle, Erz, Stein, Sand, Getreide, Zement und Ähnliches. %s Buchten zu je %s Einheiten; jede Bucht lagert jeweils eine Frachtart. Neben einem Longhaul-Terminal in dessen Einzugsgebiet bauen.",
+    "LH_WH_UNIT_DESC": "Rollenregale für verpackte Güter und Flachgut. Nicht für Flüssigkeiten, Fahrzeuge oder schwere Maschinen. %s Buchten zu je %s Einheiten, je zur Hälfte für Güter und Flachgut; jede Bucht lagert jeweils eine Frachtart. Neben einem Longhaul-Terminal in dessen Einzugsgebiet bauen."
   },
   "fr": {
     "LH_MENU": "Convoyeurs",
@@ -48,7 +56,11 @@
     "LH_BULK_DESC": "Bande en auge pour le vrac : charbon, minerai, pierre, sable, céréales, ciment, etc.",
     "LH_UNIT_DESC": "Plateau à rouleaux pour marchandises emballées et charges plates. Ni liquides, ni véhicules, ni machines lourdes.",
     "LH_SECTION_STATS": "Largeur de bande %s mm, %s m/s, %s unités par section de 4 m.",
-    "LH_BRIDGE_NAME": "Pont à chevalets en acier Longhaul"
+    "LH_BRIDGE_NAME": "Pont à chevalets en acier Longhaul",
+    "LH_WH_BULK_NAME": "Entrepôt vrac Longhaul",
+    "LH_WH_UNIT_NAME": "Entrepôt charges unitaires Longhaul",
+    "LH_WH_BULK_DESC": "Trémies ouvertes pour stocker le vrac : charbon, minerai, pierre, sable, céréales, ciment, etc. %s baies de %s unités ; chaque baie contient un seul type de fret à la fois. À construire à côté d'un terminal Longhaul, dans sa zone de desserte.",
+    "LH_WH_UNIT_DESC": "Rayonnages à rouleaux pour marchandises emballées et charges plates. Ni liquides, ni véhicules, ni machines lourdes. %s baies de %s unités, une moitié pour les marchandises, l'autre pour les charges plates ; chaque baie contient un seul type de fret à la fois. À construire à côté d'un terminal Longhaul, dans sa zone de desserte."
   },
   "es": {
     "LH_MENU": "Cintas transportadoras",
@@ -65,7 +77,11 @@
     "LH_BULK_DESC": "Banda en artesa para graneles: carbón, mineral, piedra, arena, cereal, cemento y similares.",
     "LH_UNIT_DESC": "Plataforma de rodillos para mercancía embalada y carga plana. No apta para líquidos, vehículos ni maquinaria pesada.",
     "LH_SECTION_STATS": "Ancho de banda %s mm, %s m/s, %s unidades por sección de 4 m.",
-    "LH_BRIDGE_NAME": "Puente de caballetes de acero Longhaul"
+    "LH_BRIDGE_NAME": "Puente de caballetes de acero Longhaul",
+    "LH_WH_BULK_NAME": "Almacén de granel Longhaul",
+    "LH_WH_UNIT_NAME": "Almacén de carga unitaria Longhaul",
+    "LH_WH_BULK_DESC": "Búnkeres abiertos para graneles: carbón, mineral, piedra, arena, cereal, cemento y similares. %s compartimentos de %s unidades; cada uno guarda un solo tipo de carga a la vez. Constrúyelo junto a una terminal Longhaul, dentro de su área de influencia.",
+    "LH_WH_UNIT_DESC": "Estanterías de rodillos para mercancía embalada y carga plana. No apto para líquidos, vehículos ni maquinaria pesada. %s compartimentos de %s unidades, la mitad para mercancía y la mitad para carga plana; cada uno guarda un solo tipo de carga a la vez. Constrúyelo junto a una terminal Longhaul, dentro de su área de influencia."
   },
   "it": {
     "LH_MENU": "Nastri trasportatori",
@@ -82,7 +98,11 @@
     "LH_BULK_DESC": "Nastro a conca per merci sfuse: carbone, minerale, pietra, sabbia, cereali, cemento e simili.",
     "LH_UNIT_DESC": "Piano a rulli per merci imballate e carichi piani. Non per liquidi, veicoli o macchinari pesanti.",
     "LH_SECTION_STATS": "Larghezza nastro %s mm, %s m/s, %s unità per sezione da 4 m.",
-    "LH_BRIDGE_NAME": "Ponte a cavalletti in acciaio Longhaul"
+    "LH_BRIDGE_NAME": "Ponte a cavalletti in acciaio Longhaul",
+    "LH_WH_BULK_NAME": "Magazzino rinfuse Longhaul",
+    "LH_WH_UNIT_NAME": "Magazzino colli Longhaul",
+    "LH_WH_BULK_DESC": "Bunker aperti per merci sfuse: carbone, minerale, pietra, sabbia, cereali, cemento e simili. %s baie da %s unità; ogni baia contiene un solo tipo di merce alla volta. Costruiscilo accanto a un terminal Longhaul, nel suo bacino d'utenza.",
+    "LH_WH_UNIT_DESC": "Scaffali a rulli per merci imballate e carichi piani. Non per liquidi, veicoli o macchinari pesanti. %s baie da %s unità, metà per le merci e metà per i carichi piani; ogni baia contiene un solo tipo di merce alla volta. Costruiscilo accanto a un terminal Longhaul, nel suo bacino d'utenza."
   },
   "nl": {
     "LH_MENU": "Transportbanden",
@@ -99,7 +119,11 @@
     "LH_BULK_DESC": "Trogband voor bulkgoed: steenkool, erts, steen, zand, graan, cement en dergelijke.",
     "LH_UNIT_DESC": "Rollenbaan voor verpakte goederen en platte lading. Niet voor vloeistoffen, voertuigen of zware machines.",
     "LH_SECTION_STATS": "Bandbreedte %s mm, %s m/s, %s eenheden per sectie van 4 m.",
-    "LH_BRIDGE_NAME": "Longhaul stalen schragenbrug"
+    "LH_BRIDGE_NAME": "Longhaul stalen schragenbrug",
+    "LH_WH_BULK_NAME": "Longhaul-bulkmagazijn",
+    "LH_WH_UNIT_NAME": "Longhaul-stukgoedmagazijn",
+    "LH_WH_BULK_DESC": "Open bunkers voor bulkgoed: steenkool, erts, steen, zand, graan, cement en dergelijke. %s vakken van %s eenheden; elk vak bevat één vrachtsoort tegelijk. Bouw het naast een Longhaul-terminal, binnen het verzorgingsgebied.",
+    "LH_WH_UNIT_DESC": "Rollenstellingen voor verpakte goederen en platte lading. Niet voor vloeistoffen, voertuigen of zware machines. %s vakken van %s eenheden, de helft voor goederen en de helft voor platte lading; elk vak bevat één vrachtsoort tegelijk. Bouw het naast een Longhaul-terminal, binnen het verzorgingsgebied."
   },
   "pl": {
     "LH_MENU": "Przenośniki",
@@ -116,7 +140,11 @@
     "LH_BULK_DESC": "Taśma nieckowa do ładunków sypkich: węgla, rudy, kamienia, piasku, zboża, cementu i podobnych.",
     "LH_UNIT_DESC": "Przenośnik rolkowy do towarów w opakowaniach i ładunków płaskich. Nie do cieczy, pojazdów ani ciężkich maszyn.",
     "LH_SECTION_STATS": "Szerokość taśmy %s mm, %s m/s, %s jednostek na sekcję 4 m.",
-    "LH_BRIDGE_NAME": "Stalowy most kozłowy Longhaul"
+    "LH_BRIDGE_NAME": "Stalowy most kozłowy Longhaul",
+    "LH_WH_BULK_NAME": "Magazyn Longhaul na ładunki sypkie",
+    "LH_WH_UNIT_NAME": "Magazyn Longhaul na ładunki jednostkowe",
+    "LH_WH_BULK_DESC": "Otwarte zasieki na ładunki sypkie: węgiel, rudę, kamień, piasek, zboże, cement i podobne. Liczba boksów: %s, po %s jednostek; każdy mieści naraz jeden rodzaj towaru. Zbuduj go obok terminalu Longhaul, w jego obszarze obsługi.",
+    "LH_WH_UNIT_DESC": "Regały rolkowe na towary w opakowaniach i ładunki płaskie. Nie do cieczy, pojazdów ani ciężkich maszyn. Liczba boksów: %s, po %s jednostek, połowa na towary i połowa na ładunki płaskie; każdy mieści naraz jeden rodzaj towaru. Zbuduj go obok terminalu Longhaul, w jego obszarze obsługi."
   },
   "pt_BR": {
     "LH_MENU": "Esteiras transportadoras",
@@ -133,7 +161,11 @@
     "LH_BULK_DESC": "Correia em calha para granéis: carvão, minério, pedra, areia, grãos, cimento e similares.",
     "LH_UNIT_DESC": "Mesa de roletes para mercadorias embaladas e cargas planas. Não serve para líquidos, veículos ou máquinas pesadas.",
     "LH_SECTION_STATS": "Largura da correia %s mm, %s m/s, %s unidades por seção de 4 m.",
-    "LH_BRIDGE_NAME": "Ponte de cavaletes de aço Longhaul"
+    "LH_BRIDGE_NAME": "Ponte de cavaletes de aço Longhaul",
+    "LH_WH_BULK_NAME": "Armazém de granéis Longhaul",
+    "LH_WH_UNIT_NAME": "Armazém de carga unitizada Longhaul",
+    "LH_WH_BULK_DESC": "Baias abertas para granéis: carvão, minério, pedra, areia, grãos, cimento e similares. %s baias de %s unidades; cada baia guarda um tipo de carga por vez. Construa ao lado de um terminal Longhaul, dentro da área de cobertura dele.",
+    "LH_WH_UNIT_DESC": "Estantes de roletes para mercadorias embaladas e cargas planas. Não serve para líquidos, veículos nem máquinas pesadas. %s baias de %s unidades, metade para mercadorias e metade para cargas planas; cada baia guarda um tipo de carga por vez. Construa ao lado de um terminal Longhaul, dentro da área de cobertura dele."
   },
   "ru": {
     "LH_MENU": "Конвейеры",
@@ -150,7 +182,11 @@
     "LH_BULK_DESC": "Желобчатая лента для навалочных грузов: угля, руды, камня, песка, зерна, цемента и т. п.",
     "LH_UNIT_DESC": "Роликовый настил для упакованных товаров и плоских грузов. Не для жидкостей, транспортных средств и тяжёлых машин.",
     "LH_SECTION_STATS": "Ширина ленты %s мм, %s м/с, %s ед. на секцию 4 м.",
-    "LH_BRIDGE_NAME": "Стальная эстакада Longhaul"
+    "LH_BRIDGE_NAME": "Стальная эстакада Longhaul",
+    "LH_WH_BULK_NAME": "Склад сыпучих грузов Longhaul",
+    "LH_WH_UNIT_NAME": "Склад штучных грузов Longhaul",
+    "LH_WH_BULK_DESC": "Открытые бункеры для сыпучих грузов: угля, руды, камня, песка, зерна, цемента и подобных. Отсеков: %s, по %s единиц; в каждом хранится один вид груза. Стройте рядом с терминалом Longhaul, в его зоне охвата.",
+    "LH_WH_UNIT_DESC": "Роликовые стеллажи для упакованных товаров и плоских грузов. Не для жидкостей, транспорта и тяжёлых машин. Отсеков: %s, по %s единиц, половина для товаров и половина для плоских грузов; в каждом хранится один вид груза. Стройте рядом с терминалом Longhaul, в его зоне охвата."
   },
   "ja": {
     "LH_MENU": "コンベヤ",
@@ -167,7 +203,11 @@
     "LH_BULK_DESC": "ばら積み貨物用のトラフ型ベルト：石炭、鉱石、石材、砂、穀物、セメントなど。",
     "LH_UNIT_DESC": "包装貨物や平積み貨物用のローラーデッキ。液体、車両、重機械には使えません。",
     "LH_SECTION_STATS": "ベルト幅 %s mm、%s m/s、4 m セクションあたり %s 単位。",
-    "LH_BRIDGE_NAME": "Longhaul 鋼製トレッスル橋"
+    "LH_BRIDGE_NAME": "Longhaul 鋼製トレッスル橋",
+    "LH_WH_BULK_NAME": "Longhaul ばら積み倉庫",
+    "LH_WH_UNIT_NAME": "Longhaul ユニット貨物倉庫",
+    "LH_WH_BULK_DESC": "石炭、鉱石、石材、砂、穀物、セメントなどのばら積み貨物を保管する屋外貯蔵庫。%s 区画、各 %s 単位。1 区画に保管できる貨物は一度に 1 種類です。Longhaul ターミナルの隣、その集荷範囲内に建設してください。",
+    "LH_WH_UNIT_DESC": "梱包貨物と平積み貨物を保管するローラーラック。液体、車両、重機械は保管できません。%s 区画、各 %s 単位。半分は梱包貨物用、半分は平積み貨物用です。1 区画に保管できる貨物は一度に 1 種類です。Longhaul ターミナルの隣、その集荷範囲内に建設してください。"
   },
   "ko": {
     "LH_MENU": "컨베이어",
@@ -184,7 +224,11 @@
     "LH_BULK_DESC": "벌크 화물용 트로프 벨트: 석탄, 광석, 석재, 모래, 곡물, 시멘트 등.",
     "LH_UNIT_DESC": "포장 화물과 평판 화물용 롤러 데크. 액체, 차량, 중장비에는 사용할 수 없습니다.",
     "LH_SECTION_STATS": "벨트 폭 %s mm, %s m/s, 4 m 섹션당 %s 단위.",
-    "LH_BRIDGE_NAME": "Longhaul 강철 트레슬 교량"
+    "LH_BRIDGE_NAME": "Longhaul 강철 트레슬 교량",
+    "LH_WH_BULK_NAME": "Longhaul 벌크 창고",
+    "LH_WH_UNIT_NAME": "Longhaul 유닛 화물 창고",
+    "LH_WH_BULK_DESC": "석탄, 광석, 석재, 모래, 곡물, 시멘트 등 벌크 화물을 보관하는 개방형 저장고입니다. 구획 %s개, 구획당 %s단위이며 한 구획에는 한 번에 한 종류의 화물만 보관합니다. Longhaul 터미널 옆 서비스 범위 안에 지으세요.",
+    "LH_WH_UNIT_DESC": "포장 화물과 평판 화물을 보관하는 롤러 선반입니다. 액체, 차량, 중장비는 보관할 수 없습니다. 구획 %s개, 구획당 %s단위이며 절반은 포장 화물용, 절반은 평판 화물용입니다. 한 구획에는 한 번에 한 종류의 화물만 보관합니다. Longhaul 터미널 옆 서비스 범위 안에 지으세요."
   },
   "zh_CN": {
     "LH_MENU": "输送机",
@@ -201,7 +245,11 @@
     "LH_BULK_DESC": "用于散货的槽形输送带：煤、矿石、石料、沙子、谷物、水泥等。",
     "LH_UNIT_DESC": "用于包装货物和平板货物的辊道。不适用于液体、车辆或重型机械。",
     "LH_SECTION_STATS": "带宽 %s 毫米，%s 米/秒，每 4 米输送段 %s 单位。",
-    "LH_BRIDGE_NAME": "Longhaul 钢栈桥"
+    "LH_BRIDGE_NAME": "Longhaul 钢栈桥",
+    "LH_WH_BULK_NAME": "Longhaul 散货仓库",
+    "LH_WH_UNIT_NAME": "Longhaul 件货仓库",
+    "LH_WH_BULK_DESC": "存放煤炭、矿石、石料、沙子、谷物、水泥等散货的露天料仓。共 %s 个货位，每个 %s 单位；每个货位同时只存放一种货物。请建在 Longhaul 终端旁、其覆盖范围之内。",
+    "LH_WH_UNIT_DESC": "存放包装货物和平板货物的滚筒货架。不可存放液体、车辆或重型机械。共 %s 个货位，每个 %s 单位，一半用于包装货物，一半用于平板货物；每个货位同时只存放一种货物。请建在 Longhaul 终端旁、其覆盖范围之内。"
   },
   "zh_TW": {
     "LH_MENU": "輸送機",
@@ -218,6 +266,10 @@
     "LH_BULK_DESC": "用於散貨的槽形輸送帶：煤、礦石、石料、沙子、穀物、水泥等。",
     "LH_UNIT_DESC": "用於包裝貨物和平板貨物的輥道。不適用於液體、車輛或重型機械。",
     "LH_SECTION_STATS": "帶寬 %s 公釐，%s 公尺/秒，每 4 公尺輸送段 %s 單位。",
-    "LH_BRIDGE_NAME": "Longhaul 鋼棧橋"
+    "LH_BRIDGE_NAME": "Longhaul 鋼棧橋",
+    "LH_WH_BULK_NAME": "Longhaul 散貨倉庫",
+    "LH_WH_UNIT_NAME": "Longhaul 件貨倉庫",
+    "LH_WH_BULK_DESC": "存放煤炭、礦石、石料、沙子、穀物、水泥等散貨的露天料倉。共 %s 個貨位，每個 %s 單位；每個貨位同時只存放一種貨物。請建在 Longhaul 終端旁、其覆蓋範圍之內。",
+    "LH_WH_UNIT_DESC": "存放包裝貨物和平板貨物的滾筒貨架。不可存放液體、車輛或重型機械。共 %s 個貨位，每個 %s 單位，一半用於包裝貨物，一半用於平板貨物；每個貨位同時只存放一種貨物。請建在 Longhaul 終端旁、其覆蓋範圍之內。"
   }
 }

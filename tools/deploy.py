@@ -1,6 +1,7 @@
 """Check every file reference in the mod, then copy it into the game's local mods folder.
 
 --staging copies into local/staging_area instead, ready for Mod Hub > My Mods > Upload.
+--check only checks the references and copies nothing.
 """
 import pathlib
 import re
@@ -82,6 +83,9 @@ for p in problems:
     print("PROBLEM", p)
 if problems:
     sys.exit(1)
+if "--check" in sys.argv:
+    print("check only: nothing copied")
+    sys.exit(0)
 
 dest = MODS / SRC.name
 dest.mkdir(exist_ok=True)
