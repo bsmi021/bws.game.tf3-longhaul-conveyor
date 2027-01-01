@@ -103,10 +103,17 @@ def main():
     check(sl[2]["forwardOnly"] and sl[3]["forwardOnly"], "loop lanes forwardOnly")
     check(term["cargoTransferSpeeds"] is not None, "cargoTransferSpeeds present")
     check(res["edgeLists"][1]["params"]["type"] == "bws_longhaul::/longhaul/longhaul.street_template", "belt stub without option (old terminals) stays Standard")
-    light = table["updateFn"](params, lua.table_from({"lh_belt": 0}))
-    check(light["edgeLists"][1]["params"]["type"] == "bws_longhaul::/longhaul/longhaul_light.street_template", "belt stub option 0 = Light")
-    high = table["updateFn"](params, lua.table_from({"lh_belt": 2}))
-    check(high["edgeLists"][1]["params"]["type"] == "bws_longhaul::/longhaul/longhaul_high.street_template", "belt stub param picks High")
+    def stub(**kw):
+        path = table["updateFn"](params, lua.table_from(kw))["edgeLists"][1]["params"]["type"]
+        return {"longhaul_light": "LIGHT", "longhaul": "STANDARD", "longhaul_high": "HIGH"}[path.split("/")[-1].split(".")[0]]
+    # the menu sends the number of the chosen value, counted from 1, and starts on defaultIndex (gui/construction/construction.tl)
+    option = con_table["params"][1]
+    names = [v.replace("LH_TIER_", "") for v in option["values"].values()]
+    check(option["key"] == "lh_belt_type" and option["defaultIndex"] == 1, "belt option starts on its first value")
+    check([stub(lh_belt_type=i + 1) for i in range(3)] == names == ["LIGHT", "STANDARD", "HIGH"], "belt stub is the belt chosen in the menu")
+    check([stub(lh_belt=i) for i in range(4)] == ["LIGHT", "STANDARD", "HIGH", "STANDARD"], "terminals from revision 2 keep the belt they were built with")
+    check(stub(lh_belt=1, lh_belt_type=1) == "LIGHT", "a new choice on an old terminal wins over its old one")
+    check(stub(lh_belt_type=99) == "STANDARD", "an unknown option gives Standard, never an error")
     check(res["edgeLists"][1]["snapNodes"][1] == 0, "snap node 0")
 
     # geometry: lane ends meet exactly where lanes must link

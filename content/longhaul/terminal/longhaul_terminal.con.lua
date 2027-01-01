@@ -29,10 +29,10 @@ function data()
 		order = 100,
 		params = {
 			{   -- belt type of the stub at the gate: match the belt you will connect (Light is the only one before 1925)
-				key = "lh_belt",
+				key = "lh_belt_type",                  -- number of the chosen value, counted from 1; "lh_belt" was the old, misread one
 				name = _("LH_PARAM_BELT"),
 				values = { _("LH_TIER_LIGHT"), _("LH_TIER_STANDARD"), _("LH_TIER_HIGH"), },
-				defaultIndex = 0,
+				defaultIndex = 1,
 			},
 		},
 		updateScript = {
