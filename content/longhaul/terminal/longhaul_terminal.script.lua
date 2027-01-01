@@ -62,8 +62,10 @@ function data()
 			local depot = { laneLists = {}, groundFaces = {}, models = {}, tag = 0 }
 
 			-- the belt stub with its snap node
-			-- lh_belt is the 0-based option index; terminals built before the option existed have none: keep their Standard stub
-			local beltType = captureParams.beltTemplates[(params.lh_belt or 1) + 1] or captureParams.beltTemplates[2]
+			-- lh_belt_type: the chosen option, counted from 1. Terminals built up to revision 2 do not have it. They keep the belt
+			-- they were built with: lh_belt was read one too high (1 = Standard, 2 = High, 3 = Standard), none at all = Standard.
+			local belts = captureParams.beltTemplates
+			local beltType = belts[params.lh_belt_type or (params.lh_belt or 1) + 1] or belts[2]
 			constructionutil.addEdges(curves.belt, result, "STREET", { type = beltType }, false, { 0 }, { 0 })
 
 			-- station lane lists: 0 cargo waiting edge, 1 way in, 2 way out
