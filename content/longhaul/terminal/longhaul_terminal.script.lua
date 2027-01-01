@@ -8,7 +8,9 @@ local laneutil = require "::/scripts/construction/laneutil.lua"
 --   belt stub      (0,-8) -> (0,-6)   snap node at (0,-8): the player drags the line on from here
 --   way in         lane x = +1, (1,-6) -> (1,0) -> round the loop to the stop at (0,11)
 --   way out        from the stop round the other side of the loop, back along x = -1 to (-1,-6)
---   depot          inside the loop: its way in leaves the way in at (1,0), its way out joins the way out at (-1,0)
+--   depot          inside the loop: its way out joins the way in at (5,6), before the stop; its way in leaves the way out at (-5,6)
+--                  Not the other way round: new sections then had to turn at the gate to reach this stop, and with several of them
+--                  the loop and the turn closed into a ring in which every section waited for the next one, for ever.
 --
 -- Engine facts this relies on (all of them cost the old conveyor mod a crash or a broken window to learn):
 --   * lanes of the loop are forwardOnly, otherwise a section just reverses at the stop instead of going round;
@@ -39,10 +41,10 @@ local function layout(z)
 			{ { 3.0, 8.2, z }, { -3.0, 8.2, z }, },
 		},
 		depotEnter = {
-			{ { 1.0, 0.0, z }, { 1.0, 1.0, z }, { 2.2, 1.6, z }, { 2.2, 3.4, z }, },
+			{ { -5.0, 6.0, z }, { -5.0, 5.0, z }, { -3.6, 4.4, z }, { -1.6, 4.4, z }, },
 		},
 		depotLeave = {
-			{ { -2.2, 3.4, z }, { -2.2, 1.6, z }, { -1.0, 1.0, z }, { -1.0, 0.0, z }, },
+			{ { 1.6, 4.4, z }, { 3.6, 4.4, z }, { 5.0, 5.0, z }, { 5.0, 6.0, z }, },
 		},
 	}
 end

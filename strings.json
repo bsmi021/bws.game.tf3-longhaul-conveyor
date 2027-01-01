@@ -49,7 +49,11 @@
     "LH_SEC_NAME_SECTION_B1600": "Longhaul Unit Section B1600 - Standard",
     "LH_SEC_DESC_SECTION_B1600": "Roller deck for packaged goods and flat loads. Not for liquids, vehicles or heavy machines.\nBelt width 1600 mm, 4.5 m/s, 24 units per 4 m section.",
     "LH_SEC_NAME_SECTION_B1600_HIGH": "Longhaul Unit Section B1600 - High-speed",
-    "LH_SEC_DESC_SECTION_B1600_HIGH": "Roller deck for packaged goods and flat loads. Not for liquids, vehicles or heavy machines.\nBelt width 1600 mm, 6.5 m/s, 24 units per 4 m section."
+    "LH_SEC_DESC_SECTION_B1600_HIGH": "Roller deck for packaged goods and flat loads. Not for liquids, vehicles or heavy machines.\nBelt width 1600 mm, 6.5 m/s, 24 units per 4 m section.",
+    "LH_WH_BULK_NAME": "Longhaul Bulk Warehouse",
+    "LH_WH_BULK_DESC": "Open bunkers that store bulk loads: coal, ore, stone, sand, grain, cement and the like. 3 bays of 200 units; each bay holds one cargo type at a time. Build it next to a Longhaul Terminal, inside its catchment area.",
+    "LH_WH_UNIT_NAME": "Longhaul Unit Warehouse",
+    "LH_WH_UNIT_DESC": "Roller racks that store packaged goods and flat loads. Not for liquids, vehicles or heavy machines. 4 bays of 150 units, half for goods and half for flat loads; each bay holds one cargo type at a time. Build it next to a Longhaul Terminal, inside its catchment area."
   },
   "de": {
     "LH_MENU": "Förderbänder",
@@ -101,7 +105,11 @@
     "LH_SEC_NAME_SECTION_B1600": "Longhaul-Stückgutabschnitt B1600 - Standard",
     "LH_SEC_DESC_SECTION_B1600": "Rollenbahn für verpackte Güter und Flachgut. Nicht für Flüssigkeiten, Fahrzeuge oder schwere Maschinen.\nGurtbreite 1600 mm, 4.5 m/s, 24 Einheiten je 4-m-Abschnitt.",
     "LH_SEC_NAME_SECTION_B1600_HIGH": "Longhaul-Stückgutabschnitt B1600 - Schnell",
-    "LH_SEC_DESC_SECTION_B1600_HIGH": "Rollenbahn für verpackte Güter und Flachgut. Nicht für Flüssigkeiten, Fahrzeuge oder schwere Maschinen.\nGurtbreite 1600 mm, 6.5 m/s, 24 Einheiten je 4-m-Abschnitt."
+    "LH_SEC_DESC_SECTION_B1600_HIGH": "Rollenbahn für verpackte Güter und Flachgut. Nicht für Flüssigkeiten, Fahrzeuge oder schwere Maschinen.\nGurtbreite 1600 mm, 6.5 m/s, 24 Einheiten je 4-m-Abschnitt.",
+    "LH_WH_BULK_NAME": "Longhaul-Schüttgutlager",
+    "LH_WH_BULK_DESC": "Offene Bunker für Schüttgut: Kohle, Erz, Stein, Sand, Getreide, Zement und Ähnliches. 3 Buchten zu je 200 Einheiten; jede Bucht lagert jeweils eine Frachtart. Neben einem Longhaul-Terminal in dessen Einzugsgebiet bauen.",
+    "LH_WH_UNIT_NAME": "Longhaul-Stückgutlager",
+    "LH_WH_UNIT_DESC": "Rollenregale für verpackte Güter und Flachgut. Nicht für Flüssigkeiten, Fahrzeuge oder schwere Maschinen. 4 Buchten zu je 150 Einheiten, je zur Hälfte für Güter und Flachgut; jede Bucht lagert jeweils eine Frachtart. Neben einem Longhaul-Terminal in dessen Einzugsgebiet bauen."
   },
   "fr": {
     "LH_MENU": "Convoyeurs",
@@ -153,7 +161,11 @@
     "LH_SEC_NAME_SECTION_B1600": "Section charges unitaires Longhaul B1600 - Standard",
     "LH_SEC_DESC_SECTION_B1600": "Plateau à rouleaux pour marchandises emballées et charges plates. Ni liquides, ni véhicules, ni machines lourdes.\nLargeur de bande 1600 mm, 4.5 m/s, 24 unités par section de 4 m.",
     "LH_SEC_NAME_SECTION_B1600_HIGH": "Section charges unitaires Longhaul B1600 - Rapide",
-    "LH_SEC_DESC_SECTION_B1600_HIGH": "Plateau à rouleaux pour marchandises emballées et charges plates. Ni liquides, ni véhicules, ni machines lourdes.\nLargeur de bande 1600 mm, 6.5 m/s, 24 unités par section de 4 m."
+    "LH_SEC_DESC_SECTION_B1600_HIGH": "Plateau à rouleaux pour marchandises emballées et charges plates. Ni liquides, ni véhicules, ni machines lourdes.\nLargeur de bande 1600 mm, 6.5 m/s, 24 unités par section de 4 m.",
+    "LH_WH_BULK_NAME": "Entrepôt vrac Longhaul",
+    "LH_WH_BULK_DESC": "Trémies ouvertes pour stocker le vrac : charbon, minerai, pierre, sable, céréales, ciment, etc. 3 baies de 200 unités ; chaque baie contient un seul type de fret à la fois. À construire à côté d'un terminal Longhaul, dans sa zone de desserte.",
+    "LH_WH_UNIT_NAME": "Entrepôt charges unitaires Longhaul",
+    "LH_WH_UNIT_DESC": "Rayonnages à rouleaux pour marchandises emballées et charges plates. Ni liquides, ni véhicules, ni machines lourdes. 4 baies de 150 unités, une moitié pour les marchandises, l'autre pour les charges plates ; chaque baie contient un seul type de fret à la fois. À construire à côté d'un terminal Longhaul, dans sa zone de desserte."
   },
   "es": {
     "LH_MENU": "Cintas transportadoras",
@@ -205,7 +217,11 @@
     "LH_SEC_NAME_SECTION_B1600": "Sección de carga unitaria Longhaul B1600 - Estándar",
     "LH_SEC_DESC_SECTION_B1600": "Plataforma de rodillos para mercancía embalada y carga plana. No apta para líquidos, vehículos ni maquinaria pesada.\nAncho de banda 1600 mm, 4.5 m/s, 24 unidades por sección de 4 m.",
     "LH_SEC_NAME_SECTION_B1600_HIGH": "Sección de carga unitaria Longhaul B1600 - Rápida",
-    "LH_SEC_DESC_SECTION_B1600_HIGH": "Plataforma de rodillos para mercancía embalada y carga plana. No apta para líquidos, vehículos ni maquinaria pesada.\nAncho de banda 1600 mm, 6.5 m/s, 24 unidades por sección de 4 m."
+    "LH_SEC_DESC_SECTION_B1600_HIGH": "Plataforma de rodillos para mercancía embalada y carga plana. No apta para líquidos, vehículos ni maquinaria pesada.\nAncho de banda 1600 mm, 6.5 m/s, 24 unidades por sección de 4 m.",
+    "LH_WH_BULK_NAME": "Almacén de granel Longhaul",
+    "LH_WH_BULK_DESC": "Búnkeres abiertos para graneles: carbón, mineral, piedra, arena, cereal, cemento y similares. 3 compartimentos de 200 unidades; cada uno guarda un solo tipo de carga a la vez. Constrúyelo junto a una terminal Longhaul, dentro de su área de influencia.",
+    "LH_WH_UNIT_NAME": "Almacén de carga unitaria Longhaul",
+    "LH_WH_UNIT_DESC": "Estanterías de rodillos para mercancía embalada y carga plana. No apto para líquidos, vehículos ni maquinaria pesada. 4 compartimentos de 150 unidades, la mitad para mercancía y la mitad para carga plana; cada uno guarda un solo tipo de carga a la vez. Constrúyelo junto a una terminal Longhaul, dentro de su área de influencia."
   },
   "it": {
     "LH_MENU": "Nastri trasportatori",
@@ -257,7 +273,11 @@
     "LH_SEC_NAME_SECTION_B1600": "Sezione colli Longhaul B1600 - Standard",
     "LH_SEC_DESC_SECTION_B1600": "Piano a rulli per merci imballate e carichi piani. Non per liquidi, veicoli o macchinari pesanti.\nLarghezza nastro 1600 mm, 4.5 m/s, 24 unità per sezione da 4 m.",
     "LH_SEC_NAME_SECTION_B1600_HIGH": "Sezione colli Longhaul B1600 - Veloce",
-    "LH_SEC_DESC_SECTION_B1600_HIGH": "Piano a rulli per merci imballate e carichi piani. Non per liquidi, veicoli o macchinari pesanti.\nLarghezza nastro 1600 mm, 6.5 m/s, 24 unità per sezione da 4 m."
+    "LH_SEC_DESC_SECTION_B1600_HIGH": "Piano a rulli per merci imballate e carichi piani. Non per liquidi, veicoli o macchinari pesanti.\nLarghezza nastro 1600 mm, 6.5 m/s, 24 unità per sezione da 4 m.",
+    "LH_WH_BULK_NAME": "Magazzino rinfuse Longhaul",
+    "LH_WH_BULK_DESC": "Bunker aperti per merci sfuse: carbone, minerale, pietra, sabbia, cereali, cemento e simili. 3 baie da 200 unità; ogni baia contiene un solo tipo di merce alla volta. Costruiscilo accanto a un terminal Longhaul, nel suo bacino d'utenza.",
+    "LH_WH_UNIT_NAME": "Magazzino colli Longhaul",
+    "LH_WH_UNIT_DESC": "Scaffali a rulli per merci imballate e carichi piani. Non per liquidi, veicoli o macchinari pesanti. 4 baie da 150 unità, metà per le merci e metà per i carichi piani; ogni baia contiene un solo tipo di merce alla volta. Costruiscilo accanto a un terminal Longhaul, nel suo bacino d'utenza."
   },
   "nl": {
     "LH_MENU": "Transportbanden",
@@ -309,7 +329,11 @@
     "LH_SEC_NAME_SECTION_B1600": "Longhaul-stukgoedsectie B1600 - Standaard",
     "LH_SEC_DESC_SECTION_B1600": "Rollenbaan voor verpakte goederen en platte lading. Niet voor vloeistoffen, voertuigen of zware machines.\nBandbreedte 1600 mm, 4.5 m/s, 24 eenheden per sectie van 4 m.",
     "LH_SEC_NAME_SECTION_B1600_HIGH": "Longhaul-stukgoedsectie B1600 - Snel",
-    "LH_SEC_DESC_SECTION_B1600_HIGH": "Rollenbaan voor verpakte goederen en platte lading. Niet voor vloeistoffen, voertuigen of zware machines.\nBandbreedte 1600 mm, 6.5 m/s, 24 eenheden per sectie van 4 m."
+    "LH_SEC_DESC_SECTION_B1600_HIGH": "Rollenbaan voor verpakte goederen en platte lading. Niet voor vloeistoffen, voertuigen of zware machines.\nBandbreedte 1600 mm, 6.5 m/s, 24 eenheden per sectie van 4 m.",
+    "LH_WH_BULK_NAME": "Longhaul-bulkmagazijn",
+    "LH_WH_BULK_DESC": "Open bunkers voor bulkgoed: steenkool, erts, steen, zand, graan, cement en dergelijke. 3 vakken van 200 eenheden; elk vak bevat één vrachtsoort tegelijk. Bouw het naast een Longhaul-terminal, binnen het verzorgingsgebied.",
+    "LH_WH_UNIT_NAME": "Longhaul-stukgoedmagazijn",
+    "LH_WH_UNIT_DESC": "Rollenstellingen voor verpakte goederen en platte lading. Niet voor vloeistoffen, voertuigen of zware machines. 4 vakken van 150 eenheden, de helft voor goederen en de helft voor platte lading; elk vak bevat één vrachtsoort tegelijk. Bouw het naast een Longhaul-terminal, binnen het verzorgingsgebied."
   },
   "pl": {
     "LH_MENU": "Przenośniki",
@@ -361,7 +385,11 @@
     "LH_SEC_NAME_SECTION_B1600": "Sekcja Longhaul do ładunków jednostkowych B1600 - Standardowa",
     "LH_SEC_DESC_SECTION_B1600": "Przenośnik rolkowy do towarów w opakowaniach i ładunków płaskich. Nie do cieczy, pojazdów ani ciężkich maszyn.\nSzerokość taśmy 1600 mm, 4.5 m/s, 24 jednostek na sekcję 4 m.",
     "LH_SEC_NAME_SECTION_B1600_HIGH": "Sekcja Longhaul do ładunków jednostkowych B1600 - Szybka",
-    "LH_SEC_DESC_SECTION_B1600_HIGH": "Przenośnik rolkowy do towarów w opakowaniach i ładunków płaskich. Nie do cieczy, pojazdów ani ciężkich maszyn.\nSzerokość taśmy 1600 mm, 6.5 m/s, 24 jednostek na sekcję 4 m."
+    "LH_SEC_DESC_SECTION_B1600_HIGH": "Przenośnik rolkowy do towarów w opakowaniach i ładunków płaskich. Nie do cieczy, pojazdów ani ciężkich maszyn.\nSzerokość taśmy 1600 mm, 6.5 m/s, 24 jednostek na sekcję 4 m.",
+    "LH_WH_BULK_NAME": "Magazyn Longhaul na ładunki sypkie",
+    "LH_WH_BULK_DESC": "Otwarte zasieki na ładunki sypkie: węgiel, rudę, kamień, piasek, zboże, cement i podobne. Liczba boksów: 3, po 200 jednostek; każdy mieści naraz jeden rodzaj towaru. Zbuduj go obok terminalu Longhaul, w jego obszarze obsługi.",
+    "LH_WH_UNIT_NAME": "Magazyn Longhaul na ładunki jednostkowe",
+    "LH_WH_UNIT_DESC": "Regały rolkowe na towary w opakowaniach i ładunki płaskie. Nie do cieczy, pojazdów ani ciężkich maszyn. Liczba boksów: 4, po 150 jednostek, połowa na towary i połowa na ładunki płaskie; każdy mieści naraz jeden rodzaj towaru. Zbuduj go obok terminalu Longhaul, w jego obszarze obsługi."
   },
   "pt_BR": {
     "LH_MENU": "Esteiras transportadoras",
@@ -413,7 +441,11 @@
     "LH_SEC_NAME_SECTION_B1600": "Seção de carga unitizada Longhaul B1600 - Padrão",
     "LH_SEC_DESC_SECTION_B1600": "Mesa de roletes para mercadorias embaladas e cargas planas. Não serve para líquidos, veículos ou máquinas pesadas.\nLargura da correia 1600 mm, 4.5 m/s, 24 unidades por seção de 4 m.",
     "LH_SEC_NAME_SECTION_B1600_HIGH": "Seção de carga unitizada Longhaul B1600 - Rápida",
-    "LH_SEC_DESC_SECTION_B1600_HIGH": "Mesa de roletes para mercadorias embaladas e cargas planas. Não serve para líquidos, veículos ou máquinas pesadas.\nLargura da correia 1600 mm, 6.5 m/s, 24 unidades por seção de 4 m."
+    "LH_SEC_DESC_SECTION_B1600_HIGH": "Mesa de roletes para mercadorias embaladas e cargas planas. Não serve para líquidos, veículos ou máquinas pesadas.\nLargura da correia 1600 mm, 6.5 m/s, 24 unidades por seção de 4 m.",
+    "LH_WH_BULK_NAME": "Armazém de granéis Longhaul",
+    "LH_WH_BULK_DESC": "Baias abertas para granéis: carvão, minério, pedra, areia, grãos, cimento e similares. 3 baias de 200 unidades; cada baia guarda um tipo de carga por vez. Construa ao lado de um terminal Longhaul, dentro da área de cobertura dele.",
+    "LH_WH_UNIT_NAME": "Armazém de carga unitizada Longhaul",
+    "LH_WH_UNIT_DESC": "Estantes de roletes para mercadorias embaladas e cargas planas. Não serve para líquidos, veículos nem máquinas pesadas. 4 baias de 150 unidades, metade para mercadorias e metade para cargas planas; cada baia guarda um tipo de carga por vez. Construa ao lado de um terminal Longhaul, dentro da área de cobertura dele."
   },
   "ru": {
     "LH_MENU": "Конвейеры",
@@ -465,7 +497,11 @@
     "LH_SEC_NAME_SECTION_B1600": "Секция Longhaul для штучных грузов B1600 - Стандартная",
     "LH_SEC_DESC_SECTION_B1600": "Роликовый настил для упакованных товаров и плоских грузов. Не для жидкостей, транспортных средств и тяжёлых машин.\nШирина ленты 1600 мм, 4.5 м/с, 24 ед. на секцию 4 м.",
     "LH_SEC_NAME_SECTION_B1600_HIGH": "Секция Longhaul для штучных грузов B1600 - Скоростная",
-    "LH_SEC_DESC_SECTION_B1600_HIGH": "Роликовый настил для упакованных товаров и плоских грузов. Не для жидкостей, транспортных средств и тяжёлых машин.\nШирина ленты 1600 мм, 6.5 м/с, 24 ед. на секцию 4 м."
+    "LH_SEC_DESC_SECTION_B1600_HIGH": "Роликовый настил для упакованных товаров и плоских грузов. Не для жидкостей, транспортных средств и тяжёлых машин.\nШирина ленты 1600 мм, 6.5 м/с, 24 ед. на секцию 4 м.",
+    "LH_WH_BULK_NAME": "Склад сыпучих грузов Longhaul",
+    "LH_WH_BULK_DESC": "Открытые бункеры для сыпучих грузов: угля, руды, камня, песка, зерна, цемента и подобных. Отсеков: 3, по 200 единиц; в каждом хранится один вид груза. Стройте рядом с терминалом Longhaul, в его зоне охвата.",
+    "LH_WH_UNIT_NAME": "Склад штучных грузов Longhaul",
+    "LH_WH_UNIT_DESC": "Роликовые стеллажи для упакованных товаров и плоских грузов. Не для жидкостей, транспорта и тяжёлых машин. Отсеков: 4, по 150 единиц, половина для товаров и половина для плоских грузов; в каждом хранится один вид груза. Стройте рядом с терминалом Longhaul, в его зоне охвата."
   },
   "ja": {
     "LH_MENU": "コンベヤ",
@@ -517,7 +553,11 @@
     "LH_SEC_NAME_SECTION_B1600": "ロングホール 個品セクション B1600 - 標準",
     "LH_SEC_DESC_SECTION_B1600": "包装貨物や平積み貨物用のローラーデッキ。液体、車両、重機械には使えません。\nベルト幅 1600 mm、4.5 m/s、4 m セクションあたり 24 単位。",
     "LH_SEC_NAME_SECTION_B1600_HIGH": "ロングホール 個品セクション B1600 - 高速",
-    "LH_SEC_DESC_SECTION_B1600_HIGH": "包装貨物や平積み貨物用のローラーデッキ。液体、車両、重機械には使えません。\nベルト幅 1600 mm、6.5 m/s、4 m セクションあたり 24 単位。"
+    "LH_SEC_DESC_SECTION_B1600_HIGH": "包装貨物や平積み貨物用のローラーデッキ。液体、車両、重機械には使えません。\nベルト幅 1600 mm、6.5 m/s、4 m セクションあたり 24 単位。",
+    "LH_WH_BULK_NAME": "Longhaul ばら積み倉庫",
+    "LH_WH_BULK_DESC": "石炭、鉱石、石材、砂、穀物、セメントなどのばら積み貨物を保管する屋外貯蔵庫。3 区画、各 200 単位。1 区画に保管できる貨物は一度に 1 種類です。Longhaul ターミナルの隣、その集荷範囲内に建設してください。",
+    "LH_WH_UNIT_NAME": "Longhaul ユニット貨物倉庫",
+    "LH_WH_UNIT_DESC": "梱包貨物と平積み貨物を保管するローラーラック。液体、車両、重機械は保管できません。4 区画、各 150 単位。半分は梱包貨物用、半分は平積み貨物用です。1 区画に保管できる貨物は一度に 1 種類です。Longhaul ターミナルの隣、その集荷範囲内に建設してください。"
   },
   "ko": {
     "LH_MENU": "컨베이어",
@@ -569,7 +609,11 @@
     "LH_SEC_NAME_SECTION_B1600": "롱홀 단위화물 섹션 B1600 - 표준",
     "LH_SEC_DESC_SECTION_B1600": "포장 화물과 평판 화물용 롤러 데크. 액체, 차량, 중장비에는 사용할 수 없습니다.\n벨트 폭 1600 mm, 4.5 m/s, 4 m 섹션당 24 단위.",
     "LH_SEC_NAME_SECTION_B1600_HIGH": "롱홀 단위화물 섹션 B1600 - 고속",
-    "LH_SEC_DESC_SECTION_B1600_HIGH": "포장 화물과 평판 화물용 롤러 데크. 액체, 차량, 중장비에는 사용할 수 없습니다.\n벨트 폭 1600 mm, 6.5 m/s, 4 m 섹션당 24 단위."
+    "LH_SEC_DESC_SECTION_B1600_HIGH": "포장 화물과 평판 화물용 롤러 데크. 액체, 차량, 중장비에는 사용할 수 없습니다.\n벨트 폭 1600 mm, 6.5 m/s, 4 m 섹션당 24 단위.",
+    "LH_WH_BULK_NAME": "Longhaul 벌크 창고",
+    "LH_WH_BULK_DESC": "석탄, 광석, 석재, 모래, 곡물, 시멘트 등 벌크 화물을 보관하는 개방형 저장고입니다. 구획 3개, 구획당 200단위이며 한 구획에는 한 번에 한 종류의 화물만 보관합니다. Longhaul 터미널 옆 서비스 범위 안에 지으세요.",
+    "LH_WH_UNIT_NAME": "Longhaul 유닛 화물 창고",
+    "LH_WH_UNIT_DESC": "포장 화물과 평판 화물을 보관하는 롤러 선반입니다. 액체, 차량, 중장비는 보관할 수 없습니다. 구획 4개, 구획당 150단위이며 절반은 포장 화물용, 절반은 평판 화물용입니다. 한 구획에는 한 번에 한 종류의 화물만 보관합니다. Longhaul 터미널 옆 서비스 범위 안에 지으세요."
   },
   "zh_CN": {
     "LH_MENU": "输送机",
@@ -621,7 +665,11 @@
     "LH_SEC_NAME_SECTION_B1600": "长运件货输送段 B1600 - 标准",
     "LH_SEC_DESC_SECTION_B1600": "用于包装货物和平板货物的辊道。不适用于液体、车辆或重型机械。\n带宽 1600 毫米，4.5 米/秒，每 4 米输送段 24 单位。",
     "LH_SEC_NAME_SECTION_B1600_HIGH": "长运件货输送段 B1600 - 高速",
-    "LH_SEC_DESC_SECTION_B1600_HIGH": "用于包装货物和平板货物的辊道。不适用于液体、车辆或重型机械。\n带宽 1600 毫米，6.5 米/秒，每 4 米输送段 24 单位。"
+    "LH_SEC_DESC_SECTION_B1600_HIGH": "用于包装货物和平板货物的辊道。不适用于液体、车辆或重型机械。\n带宽 1600 毫米，6.5 米/秒，每 4 米输送段 24 单位。",
+    "LH_WH_BULK_NAME": "Longhaul 散货仓库",
+    "LH_WH_BULK_DESC": "存放煤炭、矿石、石料、沙子、谷物、水泥等散货的露天料仓。共 3 个货位，每个 200 单位；每个货位同时只存放一种货物。请建在 Longhaul 终端旁、其覆盖范围之内。",
+    "LH_WH_UNIT_NAME": "Longhaul 件货仓库",
+    "LH_WH_UNIT_DESC": "存放包装货物和平板货物的滚筒货架。不可存放液体、车辆或重型机械。共 4 个货位，每个 150 单位，一半用于包装货物，一半用于平板货物；每个货位同时只存放一种货物。请建在 Longhaul 终端旁、其覆盖范围之内。"
   },
   "zh_TW": {
     "LH_MENU": "輸送機",
@@ -673,6 +721,10 @@
     "LH_SEC_NAME_SECTION_B1600": "長運件貨輸送段 B1600 - 標準",
     "LH_SEC_DESC_SECTION_B1600": "用於包裝貨物和平板貨物的輥道。不適用於液體、車輛或重型機械。\n帶寬 1600 公釐，4.5 公尺/秒，每 4 公尺輸送段 24 單位。",
     "LH_SEC_NAME_SECTION_B1600_HIGH": "長運件貨輸送段 B1600 - 高速",
-    "LH_SEC_DESC_SECTION_B1600_HIGH": "用於包裝貨物和平板貨物的輥道。不適用於液體、車輛或重型機械。\n帶寬 1600 公釐，6.5 公尺/秒，每 4 公尺輸送段 24 單位。"
+    "LH_SEC_DESC_SECTION_B1600_HIGH": "用於包裝貨物和平板貨物的輥道。不適用於液體、車輛或重型機械。\n帶寬 1600 公釐，6.5 公尺/秒，每 4 公尺輸送段 24 單位。",
+    "LH_WH_BULK_NAME": "Longhaul 散貨倉庫",
+    "LH_WH_BULK_DESC": "存放煤炭、礦石、石料、沙子、穀物、水泥等散貨的露天料倉。共 3 個貨位，每個 200 單位；每個貨位同時只存放一種貨物。請建在 Longhaul 終端旁、其覆蓋範圍之內。",
+    "LH_WH_UNIT_NAME": "Longhaul 件貨倉庫",
+    "LH_WH_UNIT_DESC": "存放包裝貨物和平板貨物的滾筒貨架。不可存放液體、車輛或重型機械。共 4 個貨位，每個 150 單位，一半用於包裝貨物，一半用於平板貨物；每個貨位同時只存放一種貨物。請建在 Longhaul 終端旁、其覆蓋範圍之內。"
   }
 }

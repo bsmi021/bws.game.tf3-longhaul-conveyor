@@ -1,0 +1,40 @@
+function data()
+return {
+	boundingInfo = { bbMax = { 5.950, 10.450, 0.030, }, bbMin = { -5.950, -12.750, -0.030, }, },
+	collider = { params = { }, type = "NONE", },
+	lods = {
+		{
+			node = {
+				children = {
+					{ materials = { "mat/longhaul_steel.mtl", }, mesh = "msh/warehouse_bay_bulk_lod0.msh", name = "floor", transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, }, },
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			visibleFrom = 0,
+			visibleTo = 2000,
+		},
+	},
+	metadata = {
+		loadIndicator = {
+			configs = {
+				bay_0 = {
+					cargoBay = {
+						bbMax = { 5.75, 10.5, 0, },
+						bbMin = { -5.75, -12.8, -5, },
+						capacity = 200,
+						cargoFormats = { "BUNKER_11x21", },
+						childId = "RootNode",
+						gridSize = { },
+						renderDistance = 3000,
+						sizePolicy = "NONE",
+						type = "LEVEL",
+					},
+				},
+			},
+			slots = { },
+		},
+	},
+	version = 2,
+}
+end

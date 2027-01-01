@@ -39,6 +39,9 @@ def main():
             s[section_key("NAME", m["stem"])] = "%s %s - %s" % (p[m["name_key"]], m["width_label"], p[m["tier_key"]])
             s[section_key("DESC", m["stem"])] = "%s\n%s" % (
                 p[m["desc_key"]], p["LH_SECTION_STATS"] % (m["width_mm"], m["speed"], m["capacity"]))
+        for w in tiers.warehouses():
+            s[w["name_key"]] = p[w["name_key"]]
+            s[w["desc_key"]] = p[w["desc_key"]] % (len(w["bays"]), w["bay_capacity"])
         out[lang] = s
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf8", newline="\n")
     print("strings.json:", len(out), "languages,", len(out["en"]), "keys each")

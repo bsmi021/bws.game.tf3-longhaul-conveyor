@@ -46,6 +46,36 @@ FAMILIES = {
 BASE_POWER = 40   # kW of a Standard-speed B800 section; scales with speed tier and belt size
 
 
+# Warehouses (native game warehouses, one per cargo family). Each bay is one stock and holds one cargo type at a time.
+# bays: (cargo class, count). Sizes and prices follow the base warehouses per unit stored (500 units: 300 000 / 50 000).
+# The classes and exclusions are the family's own, so a warehouse never stores what no section can carry.
+WAREHOUSES = {
+    "bulk": {"bays": (("BULK", 3),), "bay_capacity": 200, "name_key": "LH_WH_BULK_NAME", "desc_key": "LH_WH_BULK_DESC"},
+    "unit": {"bays": (("GOODS", 2), ("FLATBED", 2)), "bay_capacity": 150,
+             "name_key": "LH_WH_UNIT_NAME", "desc_key": "LH_WH_UNIT_DESC"},
+}
+WAREHOUSE_YEAR = 1900          # as the first base warehouses
+WAREHOUSE_LOAD_SPEED = 2.0     # as the base warehouse modules
+WAREHOUSE_COST_PER_UNIT = 600
+WAREHOUSE_UPKEEP_PER_UNIT = 100
+PASSENGERS = "::/cargos/passengers/passengers.cargo"
+
+
+def warehouses():
+    """Every warehouse as a dict: family, one cargo class per bay, exclusions, capacity and price."""
+    out = []
+    for fkey, w in WAREHOUSES.items():
+        bays = [cls for cls, count in w["bays"] for _ in range(count)]
+        assert set(bays) == set(FAMILIES[fkey]["classes"]), "bays must cover exactly what the sections carry"
+        total = len(bays) * w["bay_capacity"]
+        out.append(dict(family=fkey, stem="longhaul_warehouse_" + fkey, bays=bays, bay_capacity=w["bay_capacity"],
+                        capacity=total, classes=FAMILIES[fkey]["classes"],
+                        excluded_types=(PASSENGERS,) + FAMILIES[fkey]["excluded_types"],
+                        cost=total * WAREHOUSE_COST_PER_UNIT, upkeep=total * WAREHOUSE_UPKEEP_PER_UNIT,
+                        year=WAREHOUSE_YEAR, load_speed=WAREHOUSE_LOAD_SPEED, name_key=w["name_key"], desc_key=w["desc_key"]))
+    return out
+
+
 def models():
     """Every section vehicle as a dict: model stem, family, width, tier and all its numbers."""
     out = []
